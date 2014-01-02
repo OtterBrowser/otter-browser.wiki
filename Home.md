@@ -1,1 +1,1 @@
-Welcome to the otter wiki!
+* [Packages](https://github.com/Emdek/otter/wiki/Packages)
