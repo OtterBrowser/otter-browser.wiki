@@ -15,4 +15,21 @@
         <td>F5, ctrl r</td>
         <td>ctrl r</td>
     </tr>
+    <tr>
+        <td>Manage downloads</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>ctrl j</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Find next instance of text</td>
+        <td>Find Next</td>
+        <td></td>
+        <td></td>
+        <td>F3, ctrl g</td>
+        <td>F3</td>
+    </tr>
 </table>
+
