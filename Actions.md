@@ -31,5 +31,12 @@
         <td>F3, ctrl g</td>
         <td>F3</td>
     </tr>
+    <tr>
+        <td>Save page address as new bookmark</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>Ctrl + D</td>
+        <td></td>
+    </tr>
 </table>
-
