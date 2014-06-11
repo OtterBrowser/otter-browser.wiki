@@ -1,9 +1,9 @@
 Some references:
 
-http://help.opera.com/Windows/12.10/en/keyboard.html
-http://operawiki.info/allactions
-http://operawiki.info/AllActionsListPlus
-https://github.com/Emdek/otter/issues/324
+- http://help.opera.com/Windows/12.10/en/keyboard.html
+- http://operawiki.info/allactions
+- http://operawiki.info/AllActionsListPlus
+- https://github.com/Emdek/otter/issues/324
 
 
 .<table>
