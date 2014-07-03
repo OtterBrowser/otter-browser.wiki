@@ -1,5 +1,5 @@
 ## Official packages
-Experimental DEB packages (warning, it is currently impossible to satisfy their dependencies, until Qt 5.2.0 will be packaged) and Windows 32 bit bundle: [https://sourceforge.net/projects/otter-browser/files/otter-browser-alpha1](https://sourceforge.net/projects/otter-browser/files/otter-browser-alpha1)
+Experimental DEB packages (warning, it is currently impossible to satisfy their dependencies, until Qt 5.2.0 will be packaged) and Windows 32 bit bundle: [https://sourceforge.net/projects/otter-browser/files/otter-browser-alpha1](https://sourceforge.net/projects/otter-browser/files)
 
 ## Unofficial packages
 Arch Linux: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **eworm**)
