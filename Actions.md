@@ -8,13 +8,28 @@ Some references:
 
 .<table>
     <tr>
-        <th>Action name (Opera)</th>
-        <th>Action identifier (Otter)</th>
-        <th>Action text (Otter)</th>
-        <th>Description</th>
-        <th>Shortcuts (Opera)</th>
-        <th>Shortcuts (Otter)</th>
+        <th colspan="5">Opera</th>
+        <th colspan="5">Otter</th>
     </tr>
+    <tr>
+        <th rowspan="2">Identifier</th>
+        <th colspan="4">Shortcuts</th>
+        <th rowspan="2">AIdentifier</th>
+        <th colspan="4">Shortcuts</th>
+    </tr>
+    <tr>
+        <th>Common</th>
+        <th>Windows</th>
+        <th>MacOs</th>
+        <th>X11 (Linux / FreeBSD)</th>
+        <th>Common</th>
+        <th>Windows</th>
+        <th>MacOs</th>
+        <th>X11 (Linux / FreeBSD)</th>
+    </tr>
+</table>
+
+<table>
     <tr>
         <td>Reload</td>
         <td>Reload</td>
