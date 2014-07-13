@@ -525,18 +525,6 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>OOOO</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
 		<td>Open</td>
 		<td></td>
 		<td></td>
