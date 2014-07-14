@@ -748,8 +748,8 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
+		<td>Reload</td>
+		<td>F5, Ctrl + r</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -757,7 +757,7 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-		<td></td>
+		<td>Ctrl + r</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -1133,14 +1133,6 @@ Some references:
 	</tr></table>
 
 <table>
-    <tr>
-        <td>Reload</td>
-        <td>Reload</td>
-        <td></td>
-        <td></td>
-        <td>F5, Ctrl + r</td>
-        <td>Ctrl + r</td>
-    </tr>
     <tr>
         <td>Manage downloads</td>
         <td></td>
