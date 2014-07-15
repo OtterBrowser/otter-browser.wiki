@@ -28,7 +28,7 @@ Some references:
         <th>X11 (Linux / FreeBSD)</th>
     </tr>
 	<tr>
-		<td></td>
+		<td>---</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -40,7 +40,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>---</td>
 		<td></td>
 		<td></td>
 		<td></td>
