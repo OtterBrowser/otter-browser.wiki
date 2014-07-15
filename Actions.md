@@ -88,10 +88,10 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Add to bookmarks</td>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + D</td>
+		<td>Ctrl + D</td>
 		<td></td>
 		<td>AddBookmark</td>
 		<td></td>
@@ -412,7 +412,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Forward</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1001,9 +1001,9 @@ Some references:
 	</tr>
 	<tr>
 		<td>Manage, "transfers"</td>
+		<td></td>
 		<td>Ctrl + J</td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + J</td>
 		<td></td>
 		<td>Transfers</td>
 		<td></td>
@@ -1133,31 +1133,7 @@ Some references:
 	</tr></table>
 
 <table>
-    <tr>
-        <td>Manage downloads</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td>Ctrl + j</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Find next instance of text</td>
-        <td>Find Next</td>
-        <td></td>
-        <td></td>
-        <td>F3, Ctrl + g</td>
-        <td>F3</td>
-    </tr>
-    <tr>
-        <td>Save page address as new bookmark</td>
-        <td>Add Bookmark</td>
-        <td></td>
-        <td></td>
-        <td>Ctrl + d</td>
-        <td></td>
-    </tr>
-    <tr>
+       <tr>
         <td>Go to next page in history</td>
         <td>Forward</td>
         <td></td>
