@@ -352,39 +352,39 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Find</td>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + F</td>
+		<td>Ctrl + F</td>
 		<td></td>
 		<td>Find</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + F</td>
+		<td>Ctrl + F</td>
 		<td></td>
 	</tr>
 	<tr>
+		<td>Find next</td>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>F3, Ctrl + G</td>
+		<td>F3, Ctrl + G</td>
 		<td></td>
 		<td>FindNext</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>F3</td>
+		<td>F3</td>
 		<td></td>
 	</tr>
 	<tr>
+		<td>Find previous</td>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Shift + F3, Ctrl + Shift + G</td>
+		<td>Shift + F3, Ctrl + Shift + G</td>
 		<td></td>
 		<td>FindPrevious</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Shift + F3</td>
+		<td>Shift + F3</td>
 		<td></td>
 	</tr>
 	<tr>
@@ -749,7 +749,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Reload</td>
-		<td>F5, Ctrl + r</td>
+		<td>F5, Ctrl + R</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -757,7 +757,7 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>Ctrl + r</td>
+		<td>Ctrl + R</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -1000,8 +1000,8 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
+		<td>Manage, "transfers"</td>
+		<td>Ctrl + J</td>
 		<td></td>
 		<td></td>
 		<td></td>
