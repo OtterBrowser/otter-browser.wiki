@@ -464,11 +464,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Manage bookmarks</td>
+		<td>---</td>
+		<td>ctrl + shift + B</td>
+		<td>⌘ + Shift + B</td>
+		<td>ctrl + shift + B</td>
 		<td>ManageBookmarks</td>
 		<td></td>
 		<td></td>
@@ -477,10 +477,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Browse in new tab</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + T</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + T</td>
+		<td>Ctrl + T</td>
 		<td>NewTab</td>
 		<td></td>
 		<td></td>
@@ -501,10 +501,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Browse in new application window</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + N</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + N</td>
+		<td>Ctrl + N</td>
 		<td>NewWindow</td>
 		<td></td>
 		<td></td>
@@ -527,8 +527,8 @@ Some references:
 		<td>Open file</td>
 		<td></td>
 		<td>Ctrl + O</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + O</td>
+		<td>Ctrl + O</td>
 		<td>Open</td>
 		<td></td>
 		<td></td>
@@ -657,10 +657,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Paste from clipboard</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + V, Shift + Insert</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + V</td>
+		<td>Ctrl + V, Shift + Insert</td>
 		<td>Paste</td>
 		<td></td>
 		<td></td>
@@ -669,10 +669,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Paste and go in current or new tab</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Shift + V</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Shift + V</td>
+		<td>Ctrl + Shift + V</td>
 		<td>PasteAndGo</td>
 		<td></td>
 		<td></td>
@@ -680,11 +680,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Edit your preferences</td>
+		<td>---</td>
+		<td>Alt + P, Ctrl + F12</td>
+		<td>⌘ + ,; ⌘ + F12</td>
+		<td>Alt + P, Ctrl + F12</td>
 		<td>Preferences</td>
 		<td></td>
 		<td></td>
@@ -693,10 +693,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Print page</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + P</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + P</td>
+		<td>Ctrl + P</td>
 		<td>Print</td>
 		<td></td>
 		<td></td>
@@ -705,10 +705,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Print preview (toggles on/off)</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Shift + P</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Shift + P</td>
+		<td>Ctrl + Shift + P</td>
 		<td>PrintPreview</td>
 		<td></td>
 		<td></td>
@@ -741,10 +741,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Redo recent changes</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Y, Ctrl + Shift + Z</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Y, ⌘ + Shift + Z</td>
+		<td>Ctrl + Y, Ctrl + Shift + Z</td>
 		<td>Redo</td>
 		<td></td>
 		<td></td>
@@ -753,10 +753,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Reload (get latest version of) page</td>
-		<td>F5, Ctrl + R</td>
+		<td>---</td>
 		<td>Ctrl + R, F5</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + R, F5</td>
+		<td>Ctrl + R, F5</td>
 		<td>Reload</td>
 		<td></td>
 		<td></td>
@@ -765,10 +765,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Reload selected frame</td>
-		<td></td>
+		<td>---</td>
 		<td>Alt + F5, Ctrl + Shift + R</td>
-		<td></td>
-		<td></td>
+		<td>Option + F5, ⌘ + Shift + R</td>
+		<td>Alt + F5</td>
 		<td>ReloadFrame</td>
 		<td></td>
 		<td></td>
