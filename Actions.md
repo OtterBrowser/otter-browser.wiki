@@ -392,11 +392,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Full Screen</td>
 		<td></td>
+		<td>F11</td>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>F11</td>
 		<td>FullScreen</td>
 		<td></td>
 		<td></td>
