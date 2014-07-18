@@ -188,9 +188,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Copy selection to clipboard</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + C; Ctrl + Insert</td>
 		<td></td>
 		<td></td>
 		<td>Copy</td>
@@ -656,9 +656,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Paste from clipboard</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + V; Shift + Insert</td>
 		<td></td>
 		<td></td>
 		<td>Paste</td>
@@ -668,9 +668,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Paste and go in current or new tab</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + V</td>
 		<td></td>
 		<td></td>
 		<td>PasteAndGo</td>
@@ -752,9 +752,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Reload</td>
+		<td>Reload (get latest version of) page</td>
 		<td>F5, Ctrl + R</td>
-		<td></td>
+		<td>Ctrl + R, F5</td>
 		<td></td>
 		<td></td>
 		<td>Reload</td>
@@ -764,9 +764,9 @@ Some references:
 		<td>Ctrl + R</td>
 	</tr>
 	<tr>
+		<td>Reload selected frame</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Alt + F5, Ctrl + Shift + R</td>
 		<td></td>
 		<td></td>
 		<td>ReloadFrame</td>
@@ -932,9 +932,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Stop page loading</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Esc</td>
 		<td></td>
 		<td></td>
 		<td>Stop</td>
@@ -1004,7 +1004,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Manage downloads, Manage, "transfers"</td>
+		<td>Manage downloads</td>
 		<td></td>
 		<td>Ctrl + J</td>
 		<td>⌘ + J</td>
@@ -1028,9 +1028,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Validate source of active page or frame</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Alt + Shift + U</td>
 		<td></td>
 		<td></td>
 		<td>Validate</td>
@@ -1040,9 +1040,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Manage history</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + H</td>
 		<td></td>
 		<td></td>
 		<td>ViewHistory</td>
@@ -1052,9 +1052,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>View page source</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + U</td>
 		<td></td>
 		<td></td>
 		<td>ViewSource</td>
@@ -1064,9 +1064,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>View source of active frame</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + U</td>
 		<td></td>
 		<td></td>
 		<td>ViewSourceFrame</td>
@@ -1100,9 +1100,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Increase zoom by 10%</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Plus, Ctrl + Plus</td>
 		<td></td>
 		<td></td>
 		<td>ZoomIn</td>
@@ -1112,9 +1112,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Restore zoom to 100%</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>*, Ctrl + 0</td>
 		<td></td>
 		<td></td>
 		<td>ZoomOriginal</td>
@@ -1124,9 +1124,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Decrease zoom by 10%</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Minus, Ctrl + Minus</td>
 		<td></td>
 		<td></td>
 		<td>ZoomOut</td>
