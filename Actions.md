@@ -32,11 +32,11 @@ Some references:
         <th>X11 (Linux / FreeBSD)</th>
     </tr>
 	<tr>
+		<td>About Opera</td>
 		<td>---</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
 		<td>AboutApplication</td>
 		<td></td>
 		<td></td>
@@ -45,10 +45,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>---</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
 		<td>AboutQt</td>
 		<td></td>
 		<td></td>
@@ -344,11 +344,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Fast forward</td>
+		<td>Shift + X</td>
+		<td>Shift + X</td>
+		<td>Shift + X</td>
+		<td>Shift + X</td>
 		<td>FastForward</td>
 		<td></td>
 		<td></td>
@@ -404,11 +404,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Back</td>
+		<td>Z</td>
+		<td>Z</td>
+		<td>Z</td>
+		<td>Z</td>
 		<td>GoBack</td>
 		<td></td>
 		<td></td>
@@ -417,10 +417,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Forward</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
 		<td>GoForward</td>
 		<td></td>
 		<td></td>
@@ -525,7 +525,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Open file</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + O</td>
 		<td>⌘ + O</td>
 		<td>Ctrl + O</td>
@@ -801,10 +801,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Rewind</td>
-		<td></td>
 		<td>Shift + Z</td>
-		<td></td>
-		<td></td>
+		<td>Shift + Z</td>
+		<td>Shift + Z</td>
+		<td>Shift + Z</td>
 		<td>Rewind</td>
 		<td></td>
 		<td></td>
@@ -813,10 +813,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Save copy of page</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + S</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + S</td>
+		<td>Ctrl + S</td>
 		<td>Save</td>
 		<td></td>
 		<td></td>
@@ -897,10 +897,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Select all</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + A</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + A</td>
+		<td>Ctrl + A</td>
 		<td>SelectAll</td>
 		<td></td>
 		<td></td>
@@ -908,7 +908,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Show Menu Bar</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -933,10 +933,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Stop page loading</td>
-		<td></td>
+		<td>---</td>
 		<td>Esc</td>
-		<td></td>
-		<td></td>
+		<td>Esc, ⌘ + .</td>
+		<td>Esc</td>
 		<td>Stop</td>
 		<td></td>
 		<td></td>
@@ -1005,7 +1005,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Manage downloads</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + J</td>
 		<td>⌘ + J</td>
 		<td>Ctrl + J</td>
@@ -1017,7 +1017,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Undo recent changes</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Z</td>
 		<td>⌘ + Z</td>
 		<td>Ctrl + Z</td>
@@ -1029,10 +1029,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Validate source of active page or frame</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Alt + Shift + U</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Option + Shift + U</td>
+		<td>Ctrl + Alt + Shift + U</td>
 		<td>Validate</td>
 		<td></td>
 		<td></td>
@@ -1043,8 +1043,8 @@ Some references:
 		<td>Manage history</td>
 		<td></td>
 		<td>Ctrl + Shift + H</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Shift + H</td>
+		<td>Ctrl + Shift + H</td>
 		<td>ViewHistory</td>
 		<td></td>
 		<td></td>
