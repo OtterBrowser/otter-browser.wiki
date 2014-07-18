@@ -514,7 +514,7 @@ Some references:
 	</tr>
 	<tr>
 		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + N</td>
 		<td></td>
 		<td></td>
 		<td></td>
