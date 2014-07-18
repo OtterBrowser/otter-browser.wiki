@@ -92,10 +92,10 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Add to bookmarks</td>
+		<td>Save page address as new bookmark</td>
 		<td></td>
 		<td>Ctrl + D</td>
-		<td>Ctrl + D</td>
+		<td>⌘ + D</td>
 		<td></td>
 		<td>AddBookmark</td>
 		<td></td>
@@ -152,10 +152,10 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Close active tab</td>
+		<td>---</td>
+		<td>Ctrl + W, Ctrl + F4</td>
+		<td>⌘ + W</td>
 		<td></td>
 		<td>CloseTab</td>
 		<td></td>
@@ -190,7 +190,7 @@ Some references:
 	<tr>
 		<td>Copy selection to clipboard</td>
 		<td></td>
-		<td>Ctrl + C; Ctrl + Insert</td>
+		<td>Ctrl + C, Ctrl + Insert</td>
 		<td></td>
 		<td></td>
 		<td>Copy</td>
@@ -212,11 +212,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
 		<td>CopyAsPlainText</td>
 		<td></td>
 		<td></td>
@@ -299,8 +299,8 @@ Some references:
 		<td>Move selection to clipboard</td>
 		<td></td>
 		<td>Ctrl + X, Shift + Delete</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + X</td>
+		<td>Ctrl + X, Shift + Delete</td>
 		<td>Cut</td>
 		<td></td>
 		<td></td>
@@ -658,7 +658,7 @@ Some references:
 	<tr>
 		<td>Paste from clipboard</td>
 		<td></td>
-		<td>Ctrl + V; Shift + Insert</td>
+		<td>Ctrl + V, Shift + Insert</td>
 		<td></td>
 		<td></td>
 		<td>Paste</td>
