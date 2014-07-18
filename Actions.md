@@ -1114,9 +1114,9 @@ Some references:
 	<tr>
 		<td>Restore zoom to 100%</td>
 		<td>---</td>
-		<td>*, Ctrl + 0, 6</td>
-		<td>*, ⌘ + 0, 6</td>
-		<td>*, Ctrl + 0, 6</td>
+		<td>Ctrl + 0, *, 6</td>
+		<td>⌘ + 0, *, 6</td>
+		<td>Ctrl + 0, *, 6</td>
 		<td>ZoomOriginal</td>
 		<td></td>
 		<td></td>
