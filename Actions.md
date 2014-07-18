@@ -96,7 +96,7 @@ Some references:
 		<td>---</td>
 		<td>Ctrl + D</td>
 		<td>⌘ + D</td>
-		<td></td>
+		<td>Ctrl + D</td>
 		<td>AddBookmark</td>
 		<td></td>
 		<td></td>
@@ -156,7 +156,7 @@ Some references:
 		<td>---</td>
 		<td>Ctrl + W, Ctrl + F4</td>
 		<td>⌘ + W</td>
-		<td></td>
+		<td>Ctrl + W, Ctrl + F4</td>
 		<td>CloseTab</td>
 		<td></td>
 		<td></td>
@@ -189,10 +189,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Copy selection to clipboard</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + C, Ctrl + Insert</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + C</td>
+		<td>Ctrl + C, Ctrl + Insert</td>
 		<td>Copy</td>
 		<td></td>
 		<td></td>
@@ -297,7 +297,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Move selection to clipboard</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + X, Shift + Delete</td>
 		<td>⌘ + X</td>
 		<td>Ctrl + X, Shift + Delete</td>
@@ -309,10 +309,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Delete selection (or character right of cursor)</td>
-		<td></td>
 		<td>Delete</td>
-		<td></td>
-		<td></td>
+		<td>Delete</td>
+		<td>Delete</td>
+		<td>Delete</td>
 		<td>Delete</td>
 		<td></td>
 		<td></td>
@@ -369,10 +369,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Find next</td>
-		<td></td>
+		<td>---</td>
 		<td>F3, Ctrl + G</td>
 		<td>⌘ + G</td>
-		<td></td>
+		<td>F3, Ctrl + G</td>
 		<td>FindNext</td>
 		<td></td>
 		<td>F3</td>
@@ -381,10 +381,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Find previous</td>
-		<td></td>
+		<td>---</td>
 		<td>Shift + F3, Ctrl + Shift + G</td>
 		<td>⌘ + Shift + G</td>
-		<td></td>
+		<td>Shift + F3, Ctrl + Shift + G</td>
 		<td>FindPrevious</td>
 		<td></td>
 		<td>Shift + F3</td>
@@ -910,7 +910,7 @@ Some references:
 	<tr>
 		<td>Show Menu Bar</td>
 		<td></td>
-		<td></td>
+		<td>Alt + F11</td>
 		<td></td>
 		<td>Alt + F11</td>
 		<td>ShowMenubar</td>
@@ -945,10 +945,10 @@ Some references:
 	</tr>
 	<tr>
 		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
 		<td>SwitchApplicationLanguage</td>
 		<td></td>
 		<td></td>
@@ -1041,7 +1041,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Manage history</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Shift + H</td>
 		<td>⌘ + Shift + H</td>
 		<td>Ctrl + Shift + H</td>
@@ -1053,10 +1053,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>View page source</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + U</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + U</td>
+		<td>Ctrl + U</td>
 		<td>ViewSource</td>
 		<td></td>
 		<td></td>
@@ -1065,10 +1065,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>View source of active frame</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Shift + U</td>
-		<td></td>
-		<td></td>
+		<td>⌘ + Shift + U</td>
+		<td>Ctrl + Shift + U</td>
 		<td>ViewSourceFrame</td>
 		<td></td>
 		<td></td>
@@ -1088,7 +1088,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Work Offline</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1101,10 +1101,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Increase zoom by 10%</td>
-		<td></td>
-		<td>Plus, Ctrl + Plus</td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>Plus, Ctrl + Plus, 0</td>
+		<td>Plus, ⌘ + Plus, 0</td>
+		<td>Plus, Ctrl + Plus, 0</td>
 		<td>ZoomIn</td>
 		<td></td>
 		<td></td>
@@ -1113,10 +1113,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Restore zoom to 100%</td>
-		<td></td>
-		<td>*, Ctrl + 0</td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>*, Ctrl + 0, 6</td>
+		<td>*, ⌘ + 0, 6</td>
+		<td>*, Ctrl + 0, 6</td>
 		<td>ZoomOriginal</td>
 		<td></td>
 		<td></td>
@@ -1125,10 +1125,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Decrease zoom by 10%</td>
-		<td></td>
-		<td>Minus, Ctrl + Minus</td>
-		<td></td>
-		<td></td>
+		<td>---</td>
+		<td>Minus, Ctrl + Minus, 9</td>
+		<td>Minus, ⌘ + Minus, 9</td>
+		<td>Minus, Ctrl + Minus, 9</td>
 		<td>ZoomOut</td>
 		<td></td>
 		<td></td>
