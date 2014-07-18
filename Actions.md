@@ -476,9 +476,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Browse in new tab</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + T</td>
 		<td></td>
 		<td></td>
 		<td>NewTab</td>
@@ -488,11 +488,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Browse in new private tab</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
+		<td>---</td>
 		<td>NewTabPrivate</td>
 		<td></td>
 		<td></td>
@@ -500,9 +500,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Browse in new application window</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + N</td>
 		<td></td>
 		<td></td>
 		<td>NewWindow</td>
@@ -513,7 +513,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Browse in new private window</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + Shift + N</td>
 		<td>⌘ + Shift + N</td>
 		<td>Ctrl + Shift + N</td>
@@ -912,7 +912,7 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-		<td></td>
+		<td>Alt + F11</td>
 		<td>ShowMenubar</td>
 		<td></td>
 		<td></td>
