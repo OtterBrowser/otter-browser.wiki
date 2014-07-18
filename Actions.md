@@ -1,6 +1,11 @@
 Some references:
 
 - http://help.opera.com/Windows/12.10/en/keyboard.html
+- Opera 9.2 Keyboard Shortcuts for Windows - http://help.opera.com/Windows/9.20/en/keyboard.html
+- Opera 9.2 Keyboard Shortcuts for Mac- http://help.opera.com/Mac/9.20/en/keyboard.html
+- Opera 9.2 Keyboard Shortcuts for Linux - http://help.opera.com/Linux/9.20/en/keyboard.html
+- Opera 9.2 Keyboard Shortcuts for Solaris - http://help.opera.com/Solaris/9.20/en/keyboard.html
+- Opera 9.2 Keyboard Shortcuts for FreeBSD - http://help.opera.com/FreeBSD/9.20/en/keyboard.html
 - http://operawiki.info/allactions
 - http://operawiki.info/AllActionsListPlus
 - https://github.com/Emdek/otter/issues/324
