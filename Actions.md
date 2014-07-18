@@ -524,9 +524,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Open file</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + O</td>
 		<td></td>
 		<td></td>
 		<td>Open</td>
@@ -692,9 +692,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Print page</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + P</td>
 		<td></td>
 		<td></td>
 		<td>Print</td>
@@ -704,9 +704,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Print preview (toggles on/off)</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + P</td>
 		<td></td>
 		<td></td>
 		<td>PrintPreview</td>
@@ -740,9 +740,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Redo recent changes</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Y, Ctrl + Shift + Z</td>
 		<td></td>
 		<td></td>
 		<td>Redo</td>
@@ -800,9 +800,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Rewind</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Shift + Z</td>
 		<td></td>
 		<td></td>
 		<td>Rewind</td>
@@ -812,9 +812,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Save copy of page</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + S</td>
 		<td></td>
 		<td></td>
 		<td>Save</td>
