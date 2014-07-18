@@ -296,9 +296,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Move selection to clipboard</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + X, Shift + Delete</td>
 		<td></td>
 		<td></td>
 		<td>Cut</td>
@@ -308,9 +308,9 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
+		<td>Delete selection (or character right of cursor)</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Delete</td>
 		<td></td>
 		<td></td>
 		<td>Delete</td>
@@ -357,10 +357,10 @@ Some references:
 	</tr>
 	<tr>
 		<td>Find</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + F</td>
+		<td>⌘ + F</td>
 		<td>Ctrl + F</td>
-		<td></td>
 		<td>Find</td>
 		<td></td>
 		<td>Ctrl + F</td>
@@ -371,7 +371,7 @@ Some references:
 		<td>Find next</td>
 		<td></td>
 		<td>F3, Ctrl + G</td>
-		<td>F3, Ctrl + G</td>
+		<td>⌘ + G</td>
 		<td></td>
 		<td>FindNext</td>
 		<td></td>
@@ -383,7 +383,7 @@ Some references:
 		<td>Find previous</td>
 		<td></td>
 		<td>Shift + F3, Ctrl + Shift + G</td>
-		<td>Shift + F3, Ctrl + Shift + G</td>
+		<td>⌘ + Shift + G</td>
 		<td></td>
 		<td>FindPrevious</td>
 		<td></td>
