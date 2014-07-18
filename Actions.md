@@ -68,11 +68,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Switch to previous tab on tab bar</td>
+		<td>---</td>
+		<td>Ctrl + Shift + F6, 1</td>
+		<td>⌘ + {, ⌘ + Option + ←, 1</td>
+		<td>Ctrl + Shift + F6, 1</td>
 		<td>ActivateTabOnLeft</td>
 		<td></td>
 		<td></td>
@@ -80,11 +80,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
+		<td>Switch to next tab on tab bar</td>
+		<td>---</td>
+		<td>Ctrl + F6, 2</td>
+		<td>⌘ + }, ⌘ + Option + →, 2</td>
+		<td>Ctrl + F6, 2</td>
 		<td>ActivateTabOnRight</td>
 		<td></td>
 		<td></td>
@@ -93,7 +93,7 @@ Some references:
 	</tr>
 	<tr>
 		<td>Save page address as new bookmark</td>
-		<td></td>
+		<td>---</td>
 		<td>Ctrl + D</td>
 		<td>⌘ + D</td>
 		<td></td>
@@ -404,11 +404,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Back</td>
-		<td>Z</td>
-		<td>Z</td>
-		<td>Z</td>
-		<td>Z</td>
+		<td>Go to previous page in history</td>
+		<td>---</td>
+		<td>Alt + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, Z</td>
+		<td>⌘ + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, ⌘ + [, Z</td>
+		<td>Alt + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, Z</td>
 		<td>GoBack</td>
 		<td></td>
 		<td></td>
@@ -416,11 +416,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Forward</td>
-		<td>X</td>
-		<td>X</td>
-		<td>X</td>
-		<td>X</td>
+		<td>Go to next page in history</td>
+		<td>---</td>
+		<td>Alt + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, X</td>
+		<td>⌘ + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, ⌘ + ]X</td>
+		<td>Alt + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, X</td>
 		<td>GoForward</td>
 		<td></td>
 		<td></td>
@@ -1135,46 +1135,3 @@ Some references:
 		<td></td>
 		<td></td>
 	</tr></table>
-
-<table>
-       <tr>
-        <td>Go to next page in history</td>
-        <td>Forward</td>
-        <td></td>
-        <td></td>
-        <td>Alt + →,
-            Ctrl + →,
-            Shift + Backspace,
-            Shift + scroll wheel up,
-        </td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Go to previous page in history</td>
-        <td>Back</td>
-        <td></td>
-        <td></td>
-        <td>Alt + ←,
-            Ctrl + ←,
-            Backspace,
-            Shift + scroll wheel down,
-        </td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Switch to next tab on tab bar</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td>2,  Ctrl + F6</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Switch to previous tab on tab bar</td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td>1, Ctrl + Shift + F6</td>
-        <td></td>
-    </tr>
-</table>
