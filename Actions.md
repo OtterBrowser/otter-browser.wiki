@@ -1134,4 +1134,4 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-	</tr></table>td
+	</tr></table>
