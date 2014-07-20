@@ -404,11 +404,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Go to previous page in history</td>
-		<td>---</td>
-		<td>Alt + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, Z</td>
-		<td>⌘ + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, ⌘ + [, Z</td>
-		<td>Alt + ←, Ctrl + ←, Backspace, Shift + scroll wheel down, Z</td>
+		<td>Back</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 		<td>GoBack</td>
 		<td></td>
 		<td></td>
@@ -416,11 +416,11 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Go to next page in history</td>
-		<td>---</td>
-		<td>Alt + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, X</td>
-		<td>⌘ + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, ⌘ + ]X</td>
-		<td>Alt + →, Ctrl + →, Shift + Backspace, Shift + scroll wheel up, X</td>
+		<td>Forward</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
 		<td>GoForward</td>
 		<td></td>
 		<td></td>
@@ -716,7 +716,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Go to nickname</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -728,7 +728,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Find inline</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -740,7 +740,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Redo recent changes</td>
+		<td>Redo</td>
 		<td>---</td>
 		<td>Ctrl + Y, Ctrl + Shift + Z</td>
 		<td>⌘ + Y, ⌘ + Shift + Z</td>
@@ -752,7 +752,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Reload (get latest version of) page</td>
+		<td>Reload</td>
 		<td>---</td>
 		<td>Ctrl + R, F5</td>
 		<td>⌘ + R, F5</td>
@@ -764,7 +764,7 @@ Some references:
 		<td>Ctrl + R</td>
 	</tr>
 	<tr>
-		<td>Reload selected frame</td>
+		<td>Reload frame</td>
 		<td>---</td>
 		<td>Alt + F5, Ctrl + Shift + R</td>
 		<td>Option + F5, ⌘ + Shift + R</td>
@@ -776,7 +776,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Load image</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -788,7 +788,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Set automatic reload</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -812,7 +812,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Save copy of page</td>
+		<td>Save document</td>
 		<td>---</td>
 		<td>Ctrl + S</td>
 		<td>⌘ + S</td>
@@ -824,7 +824,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Save image</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -836,7 +836,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Save link</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -848,7 +848,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>---</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -860,7 +860,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Save media</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -872,7 +872,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Search</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -884,7 +884,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Internal Search With</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -908,7 +908,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Show Menu Bar</td>
+		<td>Enable menu bar | Disable menu bar</td>
 		<td></td>
 		<td>Alt + F11</td>
 		<td></td>
@@ -920,7 +920,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Spell check</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -932,7 +932,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Stop page loading</td>
+		<td>Stop</td>
 		<td>---</td>
 		<td>Esc</td>
 		<td>Esc, ⌘ + .</td>
@@ -944,7 +944,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>---</td>
 		<td>---</td>
 		<td>---</td>
 		<td>---</td>
@@ -956,7 +956,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Show controls | Hide controls</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -968,7 +968,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>---</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -980,7 +980,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Mute media | Unmute media</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -992,7 +992,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Play media | Pause media</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1004,7 +1004,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Manage downloads</td>
+		<td>Manage, "transfers"</td>
 		<td>---</td>
 		<td>Ctrl + J</td>
 		<td>⌘ + J</td>
@@ -1016,7 +1016,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Undo recent changes</td>
+		<td>Undo</td>
 		<td>---</td>
 		<td>Ctrl + Z</td>
 		<td>⌘ + Z</td>
@@ -1028,7 +1028,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Validate source of active page or frame</td>
+		<td>Validate frame source</td>
 		<td>---</td>
 		<td>Ctrl + Alt + Shift + U</td>
 		<td>⌘ + Option + Shift + U</td>
@@ -1040,7 +1040,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Manage history</td>
+		<td>Manage, "history"</td>
 		<td>---</td>
 		<td>Ctrl + Shift + H</td>
 		<td>⌘ + Shift + H</td>
@@ -1052,7 +1052,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>View page source</td>
+		<td>View document source</td>
 		<td>---</td>
 		<td>Ctrl + U</td>
 		<td>⌘ + U</td>
@@ -1064,7 +1064,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>View source of active frame</td>
+		<td>View frame source</td>
 		<td>---</td>
 		<td>Ctrl + Shift + U</td>
 		<td>⌘ + Shift + U</td>
@@ -1076,7 +1076,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td></td>
+		<td>Edit site preferences</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1088,7 +1088,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Work Offline</td>
+		<td>Work offline</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -1100,7 +1100,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Increase zoom by 10%</td>
+		<td>Zoom in, 10</td>
 		<td>---</td>
 		<td>Plus, Ctrl + Plus, 0</td>
 		<td>Plus, ⌘ + Plus, 0</td>
@@ -1112,7 +1112,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Restore zoom to 100%</td>
+		<td>Zoom to, 100</td>
 		<td>---</td>
 		<td>Ctrl + 0, *, 6</td>
 		<td>⌘ + 0, *, 6</td>
@@ -1124,7 +1124,7 @@ Some references:
 		<td></td>
 	</tr>
 	<tr>
-		<td>Decrease zoom by 10%</td>
+		<td>Zoom out, 10</td>
 		<td>---</td>
 		<td>Minus, Ctrl + Minus, 9</td>
 		<td>Minus, ⌘ + Minus, 9</td>
@@ -1134,4 +1134,4 @@ Some references:
 		<td></td>
 		<td></td>
 		<td></td>
-	</tr></table>
+	</tr></table>td
