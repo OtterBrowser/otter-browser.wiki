@@ -9,6 +9,7 @@ Some references:
 - http://operawiki.info/AllActionsListPlus
 - https://github.com/Emdek/otter/issues/324
 
+**The point of reference in naming Opera actions is [this page](http://help.opera.com/Windows/12.10/en/keyboard.html).**
 
 .<table>
     <tr>
