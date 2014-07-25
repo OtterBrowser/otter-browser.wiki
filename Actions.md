@@ -10,6 +10,7 @@ Some references:
 - https://github.com/Emdek/otter/issues/324
 
 **The point of reference in naming Opera actions is [this page](http://help.opera.com/Windows/12.10/en/keyboard.html).**
+**Note that currently there is no MacOS X version of Otter.**
 
 .<table>
     <tr>
