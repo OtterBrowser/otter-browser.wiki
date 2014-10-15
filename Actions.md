@@ -161,9 +161,9 @@ Some references:
 		<td>Ctrl + W, Ctrl + F4</td>
 		<td>CloseTab</td>
 		<td></td>
+		<td>Ctrl + W, Ctrl + F4</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + W, Ctrl + F4</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -197,9 +197,9 @@ Some references:
 		<td>Ctrl + C, Ctrl + Insert</td>
 		<td>Copy</td>
 		<td></td>
+		<td>Ctrl + C, Ctrl + Insert</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + C, Ctrl + Insert</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -367,7 +367,7 @@ Some references:
 		<td></td>
 		<td>Ctrl + F</td>
 		<td>Ctrl + F</td>
-		<td></td>
+		<td>Ctrl + F</td>
 	</tr>
 	<tr>
 		<td>Find next</td>
@@ -377,9 +377,9 @@ Some references:
 		<td>F3, Ctrl + G</td>
 		<td>FindNext</td>
 		<td></td>
+		<td>F3, Ctrl + G</td>
 		<td>F3</td>
-		<td>F3</td>
-		<td></td>
+		<td>F3, Ctrl + G</td>
 	</tr>
 	<tr>
 		<td>Find previous</td>
@@ -391,7 +391,7 @@ Some references:
 		<td></td>
 		<td>Shift + F3</td>
 		<td>Shift + F3</td>
-		<td></td>
+		<td>Shift + F3</td>
 	</tr>
 	<tr>
 		<td>Full Screen</td>
@@ -401,9 +401,9 @@ Some references:
 		<td>F11</td>
 		<td>FullScreen</td>
 		<td></td>
+		<td>F11</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>F11</td>
 	</tr>
 	<tr>
 		<td>Go to previous page in history</td>
@@ -509,9 +509,9 @@ Some references:
 		<td>Ctrl + N</td>
 		<td>NewWindow</td>
 		<td></td>
+		<td>Ctrl + N</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + N</td>
 	</tr>
 	<tr>
 		<td>Browse in new private window</td>
@@ -521,9 +521,9 @@ Some references:
 		<td>Ctrl + Shift + N</td>
 		<td>NewWindowPrivate</td>
 		<td></td>
+		<td>Ctrl + Shift + N</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + N</td>
 	</tr>
 	<tr>
 		<td>Open file</td>
@@ -533,9 +533,9 @@ Some references:
 		<td>Ctrl + O</td>
 		<td>Open</td>
 		<td></td>
+		<td>Ctrl + O</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + O</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -665,9 +665,9 @@ Some references:
 		<td>Ctrl + V, Shift + Insert</td>
 		<td>Paste</td>
 		<td></td>
+		<td>Ctrl + V, Shift + Insert</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + V, Shift + Insert</td>
 	</tr>
 	<tr>
 		<td>Paste and go in current or new tab</td>
@@ -677,9 +677,9 @@ Some references:
 		<td>Ctrl + Shift + V</td>
 		<td>PasteAndGo</td>
 		<td></td>
+		<td>Ctrl + Shift + V</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Shift + V</td>
 	</tr>
 	<tr>
 		<td>Edit your preferences</td>
@@ -1025,9 +1025,9 @@ Some references:
 		<td>Ctrl + Z</td>
 		<td>Undo</td>
 		<td></td>
+		<td>Ctrl + Z</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Z</td>
 	</tr>
 	<tr>
 		<td>Validate source of active page or frame</td>
@@ -1109,9 +1109,9 @@ Some references:
 		<td>Plus, Ctrl + Plus, 0</td>
 		<td>ZoomIn</td>
 		<td></td>
+		<td>Ctrl + Plus, 0</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Plus, 0</td>
 	</tr>
 	<tr>
 		<td>Restore zoom to 100%</td>
@@ -1133,7 +1133,7 @@ Some references:
 		<td>Minus, Ctrl + Minus, 9</td>
 		<td>ZoomOut</td>
 		<td></td>
+		<td>Ctrl + Minus, 9</td>
 		<td></td>
-		<td></td>
-		<td></td>
+		<td>Ctrl + Minus, 9</td>
 	</tr></table>
