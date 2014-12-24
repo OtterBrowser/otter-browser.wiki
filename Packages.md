@@ -1,5 +1,6 @@
 ## Official packages
 DEB packages prepared using Ubuntu 14.04 and Windows bundles: [https://sourceforge.net/projects/otter-browser/files/](https://sourceforge.net/projects/otter-browser/files)
+
 Ubuntu PPAs:
 https://launchpad.net/~otter-browser
 
