@@ -21,9 +21,10 @@ Some items are partially overlapping, like full control over network requests an
  13. equivalent of `QWebPage::StopScheduledPageRefresh`, maybe with proper API to get and set value;
  14. sane way to [handle mouse events](https://bugreports.qt.io/browse/QTBUG-43602);
  15. support for [fullscreen requests](https://developer.mozilla.org/en-US/docs/Web/API/Element.requestFullScreen);
- 16. custom error pages;
- 17. equivalent of `QWebSettings::setMaximumPagesInCache()` per `QWebEnginePage`;
- 18. API to get scrollbar geometry;
- 19. equivalent of `QWebPage::swallowContextMenuEvent()` (`QPoint` as parameter should be enough);
- 20. equivalent of `QWebPage::undoStack()`;
- 21. equivalent of *Qt WebKit bridge*.
+ 16. more flags for `QWebEnginePage::FindFlags`;
+ 17. custom error pages;
+ 18. equivalent of `QWebSettings::setMaximumPagesInCache()` per `QWebEnginePage`;
+ 19. API to get scrollbar geometry;
+ 20. equivalent of `QWebPage::swallowContextMenuEvent()` (`QPoint` as parameter should be enough);
+ 21. equivalent of `QWebPage::undoStack()`;
+ 22. equivalent of *Qt WebKit bridge*.
