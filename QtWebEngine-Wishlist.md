@@ -27,4 +27,5 @@ Some items are partially overlapping, like full control over network requests an
  19. API to get scrollbar geometry;
  20. equivalent of `QWebPage::swallowContextMenuEvent()` (`QPoint` as parameter should be enough);
  21. equivalent of `QWebPage::undoStack()`;
- 22. equivalent of *Qt WebKit bridge*.
+ 22. equivalent of *Qt WebKit bridge*;
+ 23. equivalent of `qWebKitVersion()`.
