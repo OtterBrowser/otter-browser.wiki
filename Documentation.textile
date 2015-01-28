@@ -49,6 +49,7 @@ Security:
 –Ciphers and Hash functions
 –Proxy
 –Root certificates
+–User certificates
 
 _______________
 
