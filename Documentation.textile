@@ -53,14 +53,3 @@ Security:
 _______________
 
 Command Line:
-–Options:
-  -h, --help           Displays this help.
-  -v, --version        Displays version information.
-  --cache <path>       Uses <path> as cache directory
-  --profile <path>     Uses <path> as profile directory
-  --session <session>  Restores session <session> if it exists
-  --privatesession     Starts private session
-  --portable           Sets profile and cache paths to directories inside the same directory as that of application binary
-
-–Arguments:
-  url                  URL to open
