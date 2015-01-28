@@ -1,0 +1,66 @@
+This documentation is a very early and unfinished version. Please do not rely on any information stated.
+
+_______________
+
+General:
+Otter is a powerful, still lightweight browser based on Qt5.
+Otter is greatly inspired by the Opera browser with their former Presto engine (Opera version 12.16).
+
+_______________
+
+Usage:
+–Mouse-Gestures (default)
+–Shortcuts (default)
+–Keywords
+
+_______________
+
+Settings:
+–about:config
+–User JavaScript
+
+_______________
+
+Interface:
+
+_______________
+
+–about:bookmarks
+–about:cache
+–about:history
+–about:transfers
+
+_______________
+
+Panels:
+–History
+–Downloads
+–Bookmarks
+
+_______________
+
+Security:
+–Do not track
+–Private mode
+–Cookie policies
+–Passwords
+–Referrer
+–User Agent
+–Ciphers and Hash functions
+–Proxy
+–Root certificates
+
+_______________
+
+Command Line:
+–Options:
+  -h, --help           Displays this help.
+  -v, --version        Displays version information.
+  --cache <path>       Uses <path> as cache directory
+  --profile <path>     Uses <path> as profile directory
+  --session <session>  Restores session <session> if it exists
+  --privatesession     Starts private session
+  --portable           Sets profile and cache paths to directories inside the same directory as that of application binary
+
+–Arguments:
+  url                  URL to open
