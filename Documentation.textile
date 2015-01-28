@@ -17,6 +17,7 @@ _______________
 
 Settings:
 –about:config
+–website specific settings
 –User JavaScript
 
 _______________
