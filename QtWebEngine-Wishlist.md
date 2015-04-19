@@ -30,3 +30,4 @@ Some items are partially overlapping, like full control over network requests an
  22. equivalent of *Qt WebKit bridge*;
  23. equivalent of `qWebKitVersion()`;
  24. equivalent of `QWebPage::printRequested()`.
+ 25. possibility to use within a QGraphicsView (without going through the need to use QGLWidget)
