@@ -11,4 +11,6 @@ Arch Linux: AUR packages for the [release version](https://aur.archlinux.org/pac
 
 openSUSE: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
+Mac OS X: 10.7+ only [https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0)
+
 If you have created packages and want to include links to them here then please notify me, preferred way is to ping Emdek at #otter-browser at freenode.
