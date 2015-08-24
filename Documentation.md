@@ -14,6 +14,8 @@ Homepage is a webpage that the user will have to set so the browser can go there
 
 Session chooser is a startup dialog to select the specific formerly saved sessions and tabs for launching. 
 
+For command line options, type `otter-browser -h` or `man otter-browser` in a terminal or console.
+
 ## Quick Preferences
 
 The quick preferences menu allows you to quickly enable and disable features like images, javascript, and plugins. Press <kbd>F12</kbd> to access it.
