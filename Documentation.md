@@ -8,7 +8,7 @@ Otter is a powerful, still lightweight browser based on Qt5. Its main source of 
 
 Otter browser can be launched from desktop icon, applications menu or command line. On startup, Otter will display a startpage, homepage or session chooser. 
 
-Startpage is a set of desktop icon-like shortcuts to multiple webpages that the user can customise. This is the default startup behaviour. 
+Startpage is a set of desktop icon-like shortcuts to multiple webpages that the user can customise, like Opera's speed dial. This is the default startup behaviour. 
 
 Homepage is a webpage that the user will have to set so the browser can go there at startup. 
 
@@ -28,9 +28,13 @@ You may not want all settings to apply to all websites at all times. For example
 
 Browser actions can be triggered by keyboard shortcuts. For example the Back action (go back one page in browser history) is usually done by clicking the Back button with the mouse, but it can also be triggered by <kbd>Alt+←</kbd> on the keyboard.
 
+Forward action (go forward one page in browser history) is similarly triggered by <kbd>Alt+→</kbd> on the keyboard.
+
 A very useful keyboard shortcut is tabs switcher or tabs cycler: <kbd>Ctrl+Tab</kbd> and <kbd>Ctrl+Shift+Tab</kbd>
 
-In Otter browser, keyboard shortcuts, also known as keybinds, can be assigned and configured to all actions that are implemented in the browser. The configuration dialog is located at Preferences (accessible with the keyboard shortcut <kbd>Ctrl+F12</kbd> by default) → Advanced → Keyboard. There you can select, clone, edit and remove different keyboard profiles. 
+In Otter browser, keyboard shortcuts, also known as keybinds, can be assigned and configured to all actions that are implemented in the browser. 
+
+The configuration dialog is located at Preferences (accessible with the keyboard shortcut <kbd>Ctrl+F12</kbd> by default) → Advanced → Keyboard. There you can select, clone, edit and remove different keyboard profiles. 
 
 ## Mouse-Gestures
 
@@ -44,15 +48,55 @@ To move a page forward in browser history, move the mouse right in the second st
 
 Tabs switcher or tabs cycler is accessible with the following mouse gesture: Press the right mouse button and scroll.
 
+Otter browser comes also with the so-called rocker gestures: 
+
+- Hold down the right mouse button and click the left button to go a page back in browser history
+- Hold down the left mouse button and click the right button to a page forward in browser history
+
 Preconfigured and configurable mouse gestures are found in gestures.ini 
+
+## Bookmarks
+
+Otter browser team strongly believes that people use bookmarks. Therefore we aim to provide a functional and flexible bookmarking experience.
+
+Bookmarks are most visibly accessible from Bookmarks menu. Other ways of access are Bookmarks sidebar (panel) and Bookmarks window. Bookmarks window can be accessed by typing `about:bookmarks` in the address field or by expanding the Bookmarks panel. 
+
+Under File → Import and Export menu, the user can select to import Opera's bookmarks format or HTML bookmarks format.
+
+Bookmarks contain a folder labelled Start page. This folder contains the Startpage shortcuts, so don't delete this folder, if you use the Startpage. However, if you delete a folder or a bookmark, it can be restored from the Trash folder in Bookmarks.
 
 ## Keywords
 
-# Settings
+Bookmark items (as viewed in Bookmarks manager) contain, in addition to the usual Title and Address fields, a field titled Keyword. By filling in this field, the user enables quick access to this particular bookmark. 
 
-## about:config
+There are two ways to access bookmark items by keyword. One way is to type the keyword on the address field and press <kbd>Enter</kbd>. This requires the user to type the complete keyword accurately.
+
+Another way to access bookmark items by keyword is to use the keyboard shortcut assigned to Quick Bookmark Access dialog. The default keyboard shortcut is <kbd>Shift+F2</kbd>. 
+
+The Quick Bookmark Access dialog launches the bookmark as soon as the typed keyword has been recognised, i.e. as soon as Otter is certain that it cannot be any other keyword, without confirmation. 
+
+For example, if you have a bookmark item for Github.com and you have applied the keyword `github` to it and it is the only keyword that starts with `g`, Otter will launch the bookmark as soon as you type `g` in the Quick Bookmark Access dialog, because it already knows the complete keyword. In contrast, the address field requires the complete and accurate keyword in order to be recognised as a bookmark keyword. 
 
 # Interface
+
+The graphical user interface of Otter browser contains the recognisable elements known from other graphical browsers:
+
+- Menubar with menus
+- Tabbar with tabs
+- Toolbars with buttons, fields, sliders, and status indicators
+- Panels and dialogs
+
+There are additional menus available by right-click in different contexts. 
+
+Each of these elements is configurable. The items can be rearranged. The bars can be completely hidden and new bars can be created by selecting Configure in the nested right-click menu. 
+
+## Tabbar
+
+By default, Otter's tabbar is situated under the topmost menubar. The tabbar contains tabs for opened webpages and the New tab button. Hovering above tabs displays a popup to preview the content of the webpage. 
+
+Tabs can be rearranged by dragging. Tabs can be cloned, pinned or detached by selecting the relevant action in the right-click menu on the relevant tab. 
+
+Pinned and detached tabs are exempt from the Close other tabs action.
 
 ## Menus
 
