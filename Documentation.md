@@ -90,38 +90,72 @@ There are additional menus available by right-click in different contexts.
 
 Each of these elements is configurable. The items can be rearranged. The bars can be completely hidden and new bars can be created by selecting Configure in the nested right-click menu. 
 
+## Menubar
+
+Hiding the Menubar in View → Toolbars → Menu Bar or File → Show menubar enables the Menu button.
+
 ## Tabbar
 
-By default, Otter's tabbar is situated under the topmost menubar. The tabbar contains tabs for opened webpages and the New tab button. Hovering above tabs displays a popup to preview the content of the webpage. 
+By default, Otter's tabbar is situated under the topmost Menubar. The tabbar contains tabs for opened webpages and the New tab button. Hovering above tabs displays a popup to preview the content of the webpage. 
 
-Tabs can be rearranged by dragging. Tabs can be cloned, pinned or detached by selecting the relevant action in the right-click menu on the relevant tab. 
+Tabs can be rearranged by dragging. Tabs can be cloned, pinned or detached by selecting the relevant action in the right-click menu on the relevant tab. Pinned and detached tabs are exempt from the Close other tabs action.
 
-Pinned and detached tabs are exempt from the Close other tabs action.
+## Toolbars
 
-## Menus
+Toolbars may contain buttons, fields, sliders and status indicators. It's possible to reposition toolbars by dragging.
 
-–about:bookmarks
-–about:cache
-–about:history
-–about:transfers
+For example, let's reposition the Tabbar by dragging. First, make sure in the menus that View → Toolbars → Lock toolbars is unticked. Second, move the mouse pointer to extreme left on the Tabbar. The mouse pointer should take the shape corresponding to Move function. At this stage, it's possible to drag the Tabbar. 
 
-# Panels
+By holding down the left mouse button at the left edge of the Tabbar (while Lock toolbars is unticked) it's possible to drag Tabbar from the top to left, right, and bottom positions.
+
+Other toolbars can be configured in the GUI dialog by right-clicking on the toolbar and going <Name of the toolbar> → Configure...
+
+### Bookmarks bar (Favorites bar)
+
+By default, Otter browser has no Favorites bar a.k.a. Bookmarks toolbar. It has to be created.
+
+Select View → Toolbars → Add New → Add Bookmarks bar. A dialog pops up where you have to assign the toolbar a name, for example "Bookmarks" and a bookmarks folder to display. If you don't have many bookmarks, then don't change the preselected folder, so everything will be displayed on the Bookmarks bar.
+
+If you later want to change the folder, the easiest way is to first create another Bookmarks toolbar and select the folder of bookmarks for it, and then remove the earlier Bookmarks bar.
 
 ## History
+
 ## Downloads
-## Bookmarks
+
+# Notes
+
+# Sessions
+
+# Ad blocking
+
+User CSS
+
+# Settings
+
+## about:config
+
+# Panels
 
 # Security
 
 ## Do not track
+
 ## Private mode
+
 ## Cookie policies
+
 ## Passwords
+
 ## Referrer
+
 ## User Agent
+
 ## Ciphers and Hash functions
+
 ## Proxy
+
 ## Root certificates
+
 ## User certificates
 
 # Command Line
