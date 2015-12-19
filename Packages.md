@@ -15,6 +15,9 @@ Arch Linux: AUR packages for the [release version](https://aur.archlinux.org/pac
 
 openSUSE: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
+VoidLinux: [https://github.com/voidlinux/void-packages/blob/976808d86a737a29b51d9727d4a24c9f1c93a171/srcpkgs/otter-browser/template]
+
 Mac OS X: 10.7+ only. You should disable Gatekeeper by Allowing applications from anywhere to install. [Mac OS X Packages](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0) (by **BugraK**)
+
 
 If you have created packages and want to include links to them here then please notify me, preferred way is to ping Emdek at #otter-browser at freenode.
