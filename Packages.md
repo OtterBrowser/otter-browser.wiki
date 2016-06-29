@@ -1,31 +1,31 @@
 ## Official packages
-Ubuntu PPAs:
+**Ubuntu PPAs**:
 https://launchpad.net/~otter-browser
 
-ROSA Linux: ```urpmi otter-browser```
+**ROSA Linux**: ```urpmi otter-browser```
 
 https://abf.rosalinux.ru/import/otter-browser / https://abf.rosalinux.ru/rosalinuxro/otter-browser
 
-OpenBSD: ```pkg_add otter-browser```
+**OpenBSD**: ```pkg_add otter-browser```
 
 Beta releases are officially packaged for OpenBSD by the Otter porting team. You can obtain the latest beta release by issuing the command provided above.
 
-FreeBSD: ```pkg install otter-browser```
+**FreeBSD**: ```pkg install otter-browser```
 
 Official packages are maintained by the [KDE/FreeBSD](https://freebsd.kde.org/people.php) team.
 
 ## Unofficial packages
-Arch Linux: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **eworm**)
+**Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **eworm**)
 
-CentOS/EL 7: Enable [nux-dextop](http://li.nux.ro/repos.html) repo then ```yum install otter-browser``` (backported from Fedora)
+**CentOS/EL 7**: Enable [nux-dextop](http://li.nux.ro/repos.html) repo then ```yum install otter-browser``` (backported from Fedora)
 
-Fedora: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
+**Fedora**: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
 
-openSUSE: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
+**openSUSE**: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
-VoidLinux: ```xbps-install otter-browser``` [Template for otter-browser](https://github.com/voidlinux/void-packages/blob/master/srcpkgs/otter-browser/template)
+**VoidLinux**: ```xbps-install otter-browser``` [Template for otter-browser](https://github.com/voidlinux/void-packages/blob/master/srcpkgs/otter-browser/template)
 
-Mac OS X: 10.7+ only. You should disable Gatekeeper by Allowing applications from anywhere to install. [Mac OS X Packages](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0) (by **BugraK**)
+**Mac OS X**: 10.7+ only. You should disable Gatekeeper by Allowing applications from anywhere to install. [Mac OS X Packages](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0) (by **BugraK**)
 
 
 If you have created packages and want to include links to them here then please notify me, preferred way is to ping Emdek at #otter-browser at freenode.
