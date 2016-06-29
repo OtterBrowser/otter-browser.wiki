@@ -3,6 +3,7 @@ Ubuntu PPAs:
 https://launchpad.net/~otter-browser
 
 ROSA Linux: ```urpmi otter-browser```
+
 https://abf.rosalinux.ru/import/otter-browser / https://abf.rosalinux.ru/rosalinuxro/otter-browser
 
 OpenBSD: ```pkg_add otter-browser```
