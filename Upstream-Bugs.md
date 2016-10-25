@@ -1,3 +1,7 @@
+## Qt bugs
+
+https://bugreports.qt.io/browse/QTBUG-56632
+
 ## QtWebKit bugs
 
 https://bugreports.qt.io/browse/QTBUG-12815
