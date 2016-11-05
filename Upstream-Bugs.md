@@ -1,18 +1,18 @@
 ## Qt bugs
 
-https://bugreports.qt.io/browse/QTBUG-56632
+QString static finalization SEGFAULT with use of QStringLiteral https://bugreports.qt.io/browse/QTBUG-49061
+
+Ctrl+Backspace in QLineEdit calls QAction https://bugreports.qt.io/browse/QTBUG-56632
 
 ## QtWebKit bugs
 
-https://bugreports.qt.io/browse/QTBUG-12815
+Support for Extended Validation (EV) certificates https://bugreports.qt.io/browse/QTBUG-12815
 
-https://bugreports.qt.io/browse/QTBUG-46520 (Windows only)
+Controls of flash based video players stop working after decreasing zoom factor under Windows https://bugreports.qt.io/browse/QTBUG-46520 (Windows only)
 
-https://bugreports.qt.io/browse/QTBUG-40559 (fixed in Qt 5.5)
+Scrolling lags/is unusable on uzbl github page https://bugreports.qt.io/browse/QTBUG-40559 (fixed in Qt 5.5)
 
-https://bugreports.qt.io/browse/QTBUG-43024 (Windows only, fixed in Qt 5.4.2)
-
-https://bugreports.qt.io/browse/QTBUG-49061
+Web kit displaying images from another tab https://bugreports.qt.io/browse/QTBUG-43024 (Windows only, fixed in Qt 5.4.2)
 
 ## See also
 
