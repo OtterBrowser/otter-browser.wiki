@@ -2,6 +2,8 @@
 **Ubuntu PPAs**:
 https://launchpad.net/~otter-browser
 
+**Many Linux distributions**: [AppImage](http://appimage.org/) on https://sourceforge.net/projects/otter-browser/files
+
 **ROSA Linux**: ```urpmi otter-browser```
 
 https://abf.rosalinux.ru/import/otter-browser / https://abf.rosalinux.ru/rosalinuxro/otter-browser
