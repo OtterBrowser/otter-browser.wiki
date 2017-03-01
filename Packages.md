@@ -17,7 +17,7 @@ Beta releases are officially packaged for OpenBSD by the Otter porting team. You
 Official packages are maintained by the [KDE/FreeBSD](https://freebsd.kde.org/people.php) team.
 
 ## Unofficial packages
-**Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **eworm**)
+**Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **m4sk1n** [previously by **eworm**])
 
 **CentOS/EL 7**: Enable [nux-dextop](http://li.nux.ro/repos.html) repo then ```yum install otter-browser``` (backported from Fedora)
 
