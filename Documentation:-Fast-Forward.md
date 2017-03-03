@@ -1,4 +1,21 @@
+Fast Forward function scans the page for links, pointing to the next page and chooses the best one based on token matching. There are  5 different token groups, each of them have different default scores (weights):
+* rel attribute, default score - 9000
+* text - link's text, *aria-label*, *title* and *alt* attributes, default score - 100
+* id - link's *id* attribute, default score - 11
+* class - link's classes, default score - 10
+* href - link's *href*, default score - 1
+
+Functionality is split into 3 parts:
+* fastforward.ini - file for tokens and their scores
+* fastforward.js - JavaScript for scanning the page for the best fast-forward link
+* Otter's integration on c++ side
+
 ## fastforward.ini
+
+Tokens are stored in fastforward.ini file. It is bundled in Otter's resources, but it can be replaced with custom file, located in Otter's configuration directory (i.e. ~/.config/fastforward.ini). File is grouped by token groups, each token can have a score. If no score is given, default group's score will be used. Scores can be negative, allowing to disfavor a link (i.e. if you don't want &lt;a href="..">Next Generation&lt;/a> to be considered as a valid fast-forward candidate, you can assign generation=-100 in fastforward.ini).  
+All tokens are case insensitive.
+
+Example of fastforward.ini:
 ```ini
 [Href]
 page
@@ -98,6 +115,24 @@ sonraki
 ```
 
 ## fastforward.js
+
+Each token from fastforward.ini is matched with approporate link's attribute via *contains* criteria. If it matches, token's score is added to the link. Link with the highest score wins. If link's score is lower than threshold (default threshold is 10), it will not be considered as valid fast-forward candidate.
+
+During execution, function is called with these parameters:
+* {isSelectingTheBestLink} - true if script is executed only to check if fast-forward button should be enabled. Optimal result is not required, if at least one link with a score above threashold is found - that is enough.
+* {hrefTokens}, {classTokens}, {idTokens}, {textTokens} - array token objects for each group, generated from fastforward.ini. Example:  
+```javascript
+[{
+	value: 'next',
+	score: 100
+},
+{
+	value: 'nästa',
+	score: 100
+}]
+```
+
+Example of fastforward.js:
 ```javascript
 (function(isSelectingTheBestLink, hrefTokens, classTokens, idTokens, textTokens)
 {
@@ -167,7 +202,7 @@ sonraki
 
 		if (links[i].search)
 		{
-			links[i].search.substr(1).split('&').every(function(item)
+			links[i].search.substr(1).split('&').forEach(function(item)
 			{
 				url.push(item.split('=')[0]);
 			});
@@ -211,6 +246,7 @@ sonraki
 			console.log('FastForward DEBUG: Choosing link with score', scoredLinks[0].score, scoredLinks[0].link.href);
 		}
 
+		//Convert link's url to absolute path
 		var link = document.createElement('a');
 		link.href = scoredLinks[0].link.href;
 
