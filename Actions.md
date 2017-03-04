@@ -7,7 +7,7 @@ Some references:
 - http://help.opera.com/FreeBSD/12.10/en/keyboard.html
 - http://operawiki.info/allactions
 - http://operawiki.info/AllActionsListPlus
-- https://github.com/Emdek/otter/issues/324
+- https://github.com/OtterBrowser/otter-browser/issues/324
 
 **The point of reference in naming Opera actions is [this page](http://help.opera.com/Windows/12.10/en/keyboard.html).**
 
