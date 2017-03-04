@@ -8,3 +8,4 @@ Some tips:
 - Otter browser has a languages switch under Help menu. Switch to a different completed language to see how things have been translated.
 - The benefit of having the language file on your computer locally and translating in Qt Linguist is that you can load your translation into Otter, find the context of the phrases, and learn to know the program better in the process.
 - Otter specifically aims to re-create some of the features of Opera Presto. Many terms and phrases for translation can be borrowed from there or other browsers.
+- In the translations there should be used ellipsis "…" instead of 3 dots "...".
