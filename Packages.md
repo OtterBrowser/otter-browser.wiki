@@ -16,6 +16,10 @@ Beta releases are officially packaged for OpenBSD by the Otter porting team. You
 
 Official packages are maintained by the [KDE/FreeBSD](https://freebsd.kde.org/people.php) team.
 
+**Gentoo**: ```emerge www-client/otter```
+
+https://packages.gentoo.org/packages/www-client/otter
+
 ## Unofficial packages
 **Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**), [weekly release](https://aur.archlinux.org/packages/otter-browser-weekly/) (by **m4sk1n**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **m4sk1n** [previously by **eworm**])
 
