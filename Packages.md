@@ -35,5 +35,6 @@ https://packages.gentoo.org/packages/www-client/otter
 
 ~~**Mac OS X**: 10.7+ only. You should disable Gatekeeper by Allowing applications from anywhere to install. [Mac OS X Packages](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0) (by **BugraK**)~~ unmaintained since beta 8
 
+Haiku also offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot. 
 
 If you have created packages and want to include links to them here then please notify me, preferred way is to ping Emdek at #otter-browser at freenode.
