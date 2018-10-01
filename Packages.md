@@ -27,6 +27,8 @@ https://packages.gentoo.org/packages/www-client/otter
 
 **Fedora**: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
 
+**Haiku** also offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot.
+
 **openSUSE**: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
 **SparkyLinux**: Add Sparky  ```testing``` (http://sparkylinux.org/repo) repo then ```apt-get install otter-browser``` 
@@ -34,7 +36,5 @@ https://packages.gentoo.org/packages/www-client/otter
 **VoidLinux**: ```xbps-install otter-browser``` [Template for otter-browser](https://github.com/voidlinux/void-packages/blob/master/srcpkgs/otter-browser/template)
 
 ~~**Mac OS X**: 10.7+ only. You should disable Gatekeeper by Allowing applications from anywhere to install. [Mac OS X Packages](https://www.dropbox.com/sh/bns6yejjguldjxv/AACzxGH3IFc6YB0KiU6pDepHa?dl=0) (by **BugraK**)~~ unmaintained since beta 8
-
-**Haiku** also offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot. 
 
 If you have created packages and want to include links to them here then please notify me, preferred way is to ping Emdek at #otter-browser at freenode.
