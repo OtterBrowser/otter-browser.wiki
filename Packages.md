@@ -27,7 +27,7 @@ https://packages.gentoo.org/packages/www-client/otter
 
 **Fedora**: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
 
-**Haiku** also offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot.
+**Haiku** offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot.
 
 **openSUSE**: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
