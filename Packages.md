@@ -20,6 +20,13 @@ Official packages are maintained by the [KDE/FreeBSD](https://freebsd.kde.org/pe
 
 https://packages.gentoo.org/packages/www-client/otter
 
+**OpenMandriva Lx 3 and older** ```urpmi otter-browser```
+
+**OpenMandriva Lx 4/Cooker and newer** ```dnf install otter-browser```
+
+Packages in OpenMandriva [ABF (Automated Build Farm)](https://abf.openmandriva.org/openmandriva/otter-browser/build_lists). 
+OpenMandriva [Build sources](https://github.com/OpenMandrivaAssociation/otter-browser) (spec files).
+
 ## Unofficial packages
 **Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**), [weekly release](https://aur.archlinux.org/packages/otter-browser-weekly/) (by **m4sk1n**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **m4sk1n** [previously by **eworm**])
 
