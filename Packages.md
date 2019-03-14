@@ -1,4 +1,6 @@
 ## Official packages
+**Arch Linux**: ```pacman -S otter-browser```
+
 **Ubuntu PPAs**:
 https://launchpad.net/~otter-browser
 
@@ -28,8 +30,6 @@ Packages in OpenMandriva [ABF (Automated Build Farm)](https://abf.openmandriva.o
 OpenMandriva [Build sources](https://github.com/OpenMandrivaAssociation/otter-browser) (spec files).
 
 ## Unofficial packages
-**Arch Linux**: AUR packages for the [release version](https://aur.archlinux.org/packages/otter-browser/) (by **boenki**), [weekly release](https://aur.archlinux.org/packages/otter-browser-weekly/) (by **m4sk1n**) or [the most recent revision](https://aur.archlinux.org/packages/otter-browser-git/) (by **Barthalion**, maintained by **m4sk1n** [previously by **eworm**])
-
 **CentOS/EL 7**: Enable [nux-dextop](http://li.nux.ro/repos.html) repo then ```yum install otter-browser``` (backported from Fedora)
 
 **Fedora**: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
