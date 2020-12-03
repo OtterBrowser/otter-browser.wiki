@@ -10,6 +10,8 @@ https://launchpad.net/~otter-browser
 
 https://abf.rosalinux.ru/import/otter-browser / https://abf.rosalinux.ru/rosalinuxro/otter-browser
 
+**Mageia**: ```urpmi otter-browser```
+
 **OpenBSD**: ```pkg_add otter-browser```
 
 Beta releases are officially packaged for OpenBSD by the Otter porting team. You can obtain the latest beta release by issuing the command provided above.
