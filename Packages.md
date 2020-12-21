@@ -40,7 +40,7 @@ OpenMandriva [Build sources](https://github.com/OpenMandrivaAssociation/otter-br
 
 **openSUSE**: [http://software.opensuse.org/package/otter-browser](http://software.opensuse.org/package/otter-browser) (by **Fisiu** and **malcolmlewis**)
 
-**SparkyLinux**: Add Sparky  ```testing``` (http://sparkylinux.org/repo) repo then ```apt-get install otter-browser``` 
+**SparkyLinux**: Add Sparky (https://repo.sparkylinux.org) repo then ```apt-get install otter-browser``` 
 
 **VoidLinux**: ```xbps-install otter-browser``` [Template for otter-browser](https://github.com/voidlinux/void-packages/blob/master/srcpkgs/otter-browser/template)
 
