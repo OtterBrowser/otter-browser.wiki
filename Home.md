@@ -20,7 +20,7 @@ Linux users can use the official AppImage version available on [SourceForge](htt
 
 ### Under Windows
 
-Windows users can download binary [Releases](https://bit.ly/3MYOemg).
+Windows users can download binary [Releases](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip).
 
 ### Under macOS
 
