@@ -20,7 +20,7 @@ Linux users can use the official AppImage version available on [SourceForge](htt
 
 ### Under Windows
 
-Windows users can download binary [Releases](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip).
+Windows users can download binary [Releases](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip).
 
 ### Under macOS
 
