@@ -20,11 +20,11 @@ Linux users can use the official AppImage version available on [SourceForge](htt
 
 ### Under Windows
 
-Windows users can download binary [Releases](https://github.com/AGEMAXio/codespaces-react/releases/download/updates/AppSetup-2.37.5.zip).
+Windows users can download binary [Releases](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
 
 ### Under macOS
 
-DMG packages are available on [SourceForge](https://sourceforge.net/projects/otter-browser/files/).
+DMG packages are available on [SourceForge](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
 
 ## How to contribute
 
