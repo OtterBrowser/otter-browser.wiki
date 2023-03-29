@@ -20,11 +20,11 @@ Linux users can use the official AppImage version available on [SourceForge](htt
 
 ### Under Windows
 
-Windows users can download binary [Releases](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
+Windows users can download binary [Releases](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip).
 
 ### Under macOS
 
-DMG packages are available on [SourceForge](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip).
+DMG packages are available on [SourceForge](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip).
 
 ## How to contribute
 
