@@ -34,7 +34,7 @@ OpenMandriva [Build sources](https://github.com/OpenMandrivaAssociation/otter-br
 ## Unofficial packages
 **CentOS/EL 7**: Enable [nux-dextop](http://li.nux.ro/repos.html) repo then ```yum install otter-browser``` (backported from Fedora)
 
-**Fedora**: [https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser](https://admin.fedoraproject.org/pkgdb/package/rpms/otter-browser) (by **martinkg**)
+**Fedora**: [https://packages.fedoraproject.org/pkgs/otter-browser/otter-browser](https://packages.fedoraproject.org/pkgs/otter-browser/otter-browser) (by **martinkg**)
 
 **Haiku** offers packages for Otter Browser in HaikuPorts that are easily installable through HaikuDepot.
 
